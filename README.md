@@ -1,26 +1,39 @@
 # lab06-proceduralFace
 
-Let's practice parameterization! We'll be starting with an oh-so-beautiful gingerbread man face that looks like this:
-![image](https://github.com/user-attachments/assets/4707eb0a-b25e-4eda-84e3-3bb336981781)
+## Surprise & DreamWorks (Quizzical): https://www.shadertoy.com/view/tXSBDV
 
-## Setup
-Start by forking [this shadertoy](https://www.shadertoy.com/view/XftyR8)
+Surprise: 0; DreamWorks: 0
 
-## Task 1
-In the faceSDF function, add a new float parameter called SUPRISE a value between 0 and 1. Copying the way EYE_SEPARATION is used, modify the face such that the gingerbread face looks more or less surprised based on the value of SURPRISE. SURPRISE = 0 should be not very surprised, and SUPRISE = 1.0 should look very surprised. Note that the face shouldn't look broken for any value in that range!
-Changing this parameter should change at least 3 geometic attributes of the face and more than one facial feature (just eyebrows are NOT SUFFICIENT).
+<img width="500" height="300" alt="Screenshot 2025-11-12 at 11 33 25 AM" src="https://github.com/user-attachments/assets/4d8ec40a-e642-4a91-ad5e-ee10e041ede6" />
 
-![image](https://github.com/user-attachments/assets/76d63b1b-f3af-456a-8031-8b8da0abe125)
+Surprise: 0.5; DreamWorks: 0
 
-## Task 2
-Your own parameter! Create a new attribute of your choice that maps to a procedural face characteristic in the domain of [0,1]. It SHOULD NOT be a literal attribute, eg. eye-separation or mouth size, but instead a more qualitative, subjective quality that you tie to specific geometic parameters using your design sense. Have fun!
+<img width="500" height="300" alt="Screenshot 2025-11-12 at 11 33 43 AM" src="https://github.com/user-attachments/assets/a1b5e564-d1af-44c1-bb98-9aa1cdf9af9a" />
 
-## Extra Credit
-In the faceSDF function, create a new float parameter called SADNESS. Follow the same guidelines as outlined in Task 1.
- 
-## Submission
-- Create a pull request to this repository
-- In the README, include the names of both your team members
-- In the README, create a link to your shader toy solutions
-- Make sure your shadertoy is set to UNLISTED or PUBLIC (so we can see them!)
+Surprise: 1; DreamWorks: 0
 
+<img width="500" height="300" alt="Screenshot 2025-11-12 at 11 33 58 AM" src="https://github.com/user-attachments/assets/2d92ac0f-9dc5-4ae8-9787-b2de42c9b84f" />
+
+Surprise: 0; DreamWorks: .5
+
+<img width="500" height="300" alt="Screenshot 2025-11-12 at 11 34 15 AM" src="https://github.com/user-attachments/assets/bc48aa84-027d-41f8-82cb-783aaea75e33" />
+
+Surprise: 0; DreamWorks: 1
+
+<img width="500" height="300" alt="Screenshot 2025-11-12 at 11 34 31 AM" src="https://github.com/user-attachments/assets/e5e55299-65c4-4067-bbd9-19d6f029cc76" />
+
+Surprise: 0.5; DreamWorks: 0.5
+
+<img width="500" height="300" alt="Screenshot 2025-11-12 at 11 34 47 AM" src="https://github.com/user-attachments/assets/02b3e728-6775-480f-9789-49e8738ed5dc" />
+
+Surprise: 0.5; DreamWorks: 1
+
+<img width="500" height="300" alt="Screenshot 2025-11-12 at 11 35 01 AM" src="https://github.com/user-attachments/assets/55a9b9be-d521-4aee-9afd-de3977463b04" />
+
+Surprise: 1; DreamWorks: .5
+
+<img width="500" height="300" alt="Screenshot 2025-11-12 at 11 35 19 AM" src="https://github.com/user-attachments/assets/c9af0d32-0c29-48db-a55c-7fecfe75e64c" />
+
+Surprise: 1; DreamWorks: 1
+
+<img width="500" height="300" alt="Screenshot 2025-11-12 at 11 35 38 AM" src="https://github.com/user-attachments/assets/6badd105-1f17-4cd3-8fb2-b2523f6c6254" />
