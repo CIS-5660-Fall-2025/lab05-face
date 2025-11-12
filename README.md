@@ -14,18 +14,29 @@ SURPRISE = 1:
 
 <img width="653" height="370" alt="image" src="https://github.com/user-attachments/assets/d7dd4a0d-5fae-484c-ab44-2234b1e42a7b" />
 
+SURPRISE = 0.25, SLEEPINESS = 0.5:
 
-SURPRISE = 1, DREAD = 0.5:
+<img width="653" height="369" alt="image" src="https://github.com/user-attachments/assets/5f38b6ef-9072-4738-8fea-2878d3e2f7bf" />
 
-<img width="661" height="372" alt="image" src="https://github.com/user-attachments/assets/5db191d1-e512-4024-bf13-dd0ad6153891" />
+SURPRISE = 1, SLEEPINESS = 1:
 
-SURPRISE = 1, DREAD = 1:
+<img width="653" height="376" alt="image" src="https://github.com/user-attachments/assets/f64ed330-6011-4bd4-bf56-46354a48fa68" />
 
-<img width="642" height="366" alt="image" src="https://github.com/user-attachments/assets/09a787ba-b7af-422e-9a8e-4abcf0a75ef0" />
+SURPRISE = 1, SLEEPINESS = 0, SADNESS = 0.5:
 
-SURPRISE = 0.5, DREAD = 1:
+<img width="646" height="370" alt="image" src="https://github.com/user-attachments/assets/545bcab1-0a87-4b48-ac37-2d14e0fba3ff" />
 
-<img width="654" height="373" alt="image" src="https://github.com/user-attachments/assets/bec8c866-1c4f-4490-a1d2-f3a1d2ef2a0d" />
+SURPRISE = 1, SLEEPINESS = 1, SADNESS = 1:
+
+<img width="649" height="364" alt="image" src="https://github.com/user-attachments/assets/e23e2f1d-f634-4fd3-9389-50887a254a41" />
+
+SURPRISE = 1, SLEEPINESS = 0, SADNESS = 1:
+
+<img width="652" height="367" alt="image" src="https://github.com/user-attachments/assets/f937ddbf-3304-49c1-8e76-d07e742fd3f8" />
+
+SURPRISE = 0.5, SLEEPINESS = 0, SADNESS = 1:
+
+<img width="648" height="363" alt="image" src="https://github.com/user-attachments/assets/63aedca4-7184-4f29-843e-474b3bcf3b94" />
 
 
 ---
