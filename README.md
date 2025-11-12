@@ -3,6 +3,8 @@
 ## Submission
 https://www.shadertoy.com/view/w3BBDV
 
+## Overview
+
 Let's practice parameterization! We'll be starting with an oh-so-beautiful gingerbread man face that looks like this:
 ![image](https://github.com/user-attachments/assets/4707eb0a-b25e-4eda-84e3-3bb336981781)
 
