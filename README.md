@@ -1,5 +1,20 @@
-# lab06-proceduralFace
 
+# Saahil Gupta - lab06-proceduralFace 
+- [Shadertoy Link](https://www.shadertoy.com/view/W3jBDK)
+- Please note: for some reason, ShaderToy decided to play mean today and not let me make my project public or unlisted, even though my account is verified. Funny stuff. Hopefully this will be fixed by the submission deadline and I will be able to update this readme. However, in the case that it isn't, I've included the code in this PR at `main.glsl`. 
+
+The following images show a regular face, surprised face, sleepy face, and sad face :)
+
+<img width="1006" height="560" alt="image" src="https://github.com/user-attachments/assets/0b3c2c66-c20d-46c3-8e45-5c6e248849ce" />
+
+<img width="992" height="558" alt="image" src="https://github.com/user-attachments/assets/ac3856a1-ee64-4aad-a19e-936ff4522609" />
+
+<img width="1007" height="564" alt="image" src="https://github.com/user-attachments/assets/ca93fef8-b0be-4d7a-a142-3fe177039d9d" />
+
+<img width="994" height="553" alt="image" src="https://github.com/user-attachments/assets/767f1431-ed19-4bc7-9e8b-f79c879ee4b1" />
+
+
+# Instructions
 Let's practice parameterization! We'll be starting with an oh-so-beautiful gingerbread man face that looks like this:
 ![image](https://github.com/user-attachments/assets/4707eb0a-b25e-4eda-84e3-3bb336981781)
 
