@@ -1,26 +1,47 @@
-# lab06-proceduralFace
+# Procedural Faces Lab
 
-Let's practice parameterization! We'll be starting with an oh-so-beautiful gingerbread man face that looks like this:
+Shadertoy Link: https://www.shadertoy.com/view/wXSfD3
+
+Original Face:
 ![image](https://github.com/user-attachments/assets/4707eb0a-b25e-4eda-84e3-3bb336981781)
 
-## Setup
-Start by forking [this shadertoy](https://www.shadertoy.com/view/XftyR8)
+## Surprise Parameter
+In the faceSDF function, added a new float parameter called SURPRISE, a value between 0 and 1. Copying the way EYE_SEPARATION is used, modified the face such that the gingerbread face looks more or less surprised based on the value of SURPRISE. SURPRISE = 0 is not very surprised, and SUPRISE = 1.0 is very surprised.
+Changing this parameter changes eye size (radius is inversely proportional to SURPRISE), eyebrow angle, and mouth size (both proportional to SURPRISE).
 
-## Task 1
-In the faceSDF function, add a new float parameter called SUPRISE a value between 0 and 1. Copying the way EYE_SEPARATION is used, modify the face such that the gingerbread face looks more or less surprised based on the value of SURPRISE. SURPRISE = 0 should be not very surprised, and SUPRISE = 1.0 should look very surprised. Note that the face shouldn't look broken for any value in that range!
-Changing this parameter should change at least 3 geometic attributes of the face and more than one facial feature (just eyebrows are NOT SUFFICIENT).
+<img width="795" height="448" alt="image" src="https://github.com/user-attachments/assets/b3ca6863-b718-4b8f-a20c-b525ecf2776e" />
+<br />
+SURPRISE = 0.2
+<br />
 
-![image](https://github.com/user-attachments/assets/76d63b1b-f3af-456a-8031-8b8da0abe125)
+<img width="796" height="450" alt="image" src="https://github.com/user-attachments/assets/8c4d0e07-6234-445a-850e-8af5c6ee7ad1" />
+<br />
+SURPRISE = 0.5
+<br />
 
-## Task 2
-Your own parameter! Create a new attribute of your choice that maps to a procedural face characteristic in the domain of [0,1]. It SHOULD NOT be a literal attribute, eg. eye-separation or mouth size, but instead a more qualitative, subjective quality that you tie to specific geometic parameters using your design sense. Have fun!
+<img width="796" height="449" alt="image" src="https://github.com/user-attachments/assets/3b011ad8-b5d5-4731-80f8-6a2975e4d708" />
+<br />
+SURPRISE = 1.0
+<br />
+
+## Anger Parameter
+In the faceSDF function, added a new float parameter called ANGER, a value between 0 and 1. Copying the way EYE_SEPERATION and SURPRISE are used, modified the face such that the gingerbread face looks more or less angry based on the value of ANGER. ANGER = 0 is not very angry, and ANGRY = 1.0 is very angry.
+Changing this parameter changes eyebrow overlap with eye, eyebrow angle, and mouth size.
+
+<img width="798" height="451" alt="image" src="https://github.com/user-attachments/assets/db33baf6-3dd1-4086-9a41-30143dbd6f6b" />
+<br />
+ANGRY = 0.3
+<br />
+
+<img width="793" height="447" alt="image" src="https://github.com/user-attachments/assets/58af3d82-9286-40ae-b011-d243bb8b6794" />
+<br />
+ANGRY = 0.6
+<br />
+
+<img width="797" height="446" alt="image" src="https://github.com/user-attachments/assets/82cc9c4e-700c-4f8e-bb5f-f63429c52fa4" />
+<br />
+ANGRY = 0.9
+<br />
 
 ## Extra Credit
 In the faceSDF function, create a new float parameter called SADNESS. Follow the same guidelines as outlined in Task 1.
- 
-## Submission
-- Create a pull request to this repository
-- In the README, include the names of both your team members
-- In the README, create a link to your shader toy solutions
-- Make sure your shadertoy is set to UNLISTED or PUBLIC (so we can see them!)
-
