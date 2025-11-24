@@ -1,5 +1,10 @@
 # lab06-proceduralFace
 
+Shadertoy: https://www.shadertoy.com/view/3cdcW8#
+
+<img width="292" height="251" alt="image" src="https://github.com/user-attachments/assets/be570db6-693e-4215-9313-4ff216e6eece" />
+
+
 Let's practice parameterization! We'll be starting with an oh-so-beautiful gingerbread man face that looks like this:
 ![image](https://github.com/user-attachments/assets/4707eb0a-b25e-4eda-84e3-3bb336981781)
 
